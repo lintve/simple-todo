@@ -1,14 +1,15 @@
-import { loginResponse } from "./types.ts";
+import type { LoginResponse } from "./types";
+
 const BASE_URL = "http://localhost:3000/api";
 
 export async function login(
   email: string,
   password: string,
-): Promise<loginResponse> {
-  const response = await fetch(`${BASE_URL / login}`, {
+): Promise<LoginResponse> {
+  const response = await fetch(`${BASE_URL}/login`, {
     method: "POST",
     headers: {
-      "Content-Type": "application/js",
+      "Content-Type": "application/json",
     },
     body: JSON.stringify({ email, password }),
   });
