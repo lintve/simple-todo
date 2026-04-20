@@ -8,6 +8,6 @@ export interface Todo {
   created: string;
   updated: string;
 }
-export interface loginResponse {
+export interface LoginResponse {
   API_KEY: string;
 }
